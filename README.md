@@ -4,9 +4,13 @@
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
 ![ML](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+[![Live App](https://img.shields.io/badge/Live%20App-Streamlit%20Cloud-FF4B4B?logo=streamlit)](https://diabetes-risk-prediction-bbhtexy7zklqtctfbjazvx.streamlit.app/)
 
 A Machine Learning based web application that predicts the risk of Diabetes using health parameters.  
 Built using Python, Scikit-learn, and Streamlit with a clean and interactive user interface.
+
+### 🌐 Live Demo
+👉 **Open the Live Web App:** https://diabetes-risk-prediction-bbhtexy7zklqtctfbjazvx.streamlit.app/
 
 ---
 
